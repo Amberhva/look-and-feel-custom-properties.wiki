@@ -1,1 +1,14 @@
-Welcome to the look-and-feel-custom-properties wiki!
+📄 Debriefing
+##  📁 Algemene informatie
+* Uitvoerende: Amber v/d Reijden
+* Datum: 05-09-2022
+* Project: your-tribe-profile-card
+
+## 📂 Achtergrondinformatie
+Pas custom properties toe op de CSS style guide voor de opdrachtgever.
+
+## 📚 Opdrachtomschrijving
+Je leert om je CSS beter te structureren door custom properties te gebruiken.
+
+## 📌 Doelstelling
+Je leert wat custom properties en container queries zijn en hoe je ze kan gebruiken voor een slimmere, consistentere en beter onderhoudbare CSS. Daarnaast kijken we ook hoe je je CSS-bestand kan structureren.
