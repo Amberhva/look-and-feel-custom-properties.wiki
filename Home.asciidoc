@@ -1,8 +1,10 @@
-📄 Debriefing
-##  📁 Algemene informatie
+# 📄 Debriefing
+
+## 📁 Algemene informatie
+
 * Uitvoerende: Amber v/d Reijden
-* Datum: 05-09-2022
-* Project: your-tribe-profile-card
+* Datum: 30-11-2022
+* Project: look-and-feel-custom-properties
 
 ## 📂 Achtergrondinformatie
 Pas custom properties toe op de CSS style guide voor de opdrachtgever.
