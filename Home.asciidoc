@@ -5,6 +5,7 @@
 * Uitvoerende: Amber v/d Reijden
 * Datum: 30-11-2022
 * Project: look-and-feel-custom-properties
+* https://github.com/Amberhva/look-and-feel-custom-properties/wiki/%F0%9F%8C%8C-Over-de-Custom-Properties-&-Media-Queries[Over Custom Properties & Media Queries]
 
 ## 📂 Achtergrondinformatie
 Pas custom properties toe op de CSS style guide voor de opdrachtgever.
