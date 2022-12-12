@@ -38,4 +38,4 @@ Hieronder zie je een voorbeeld van hoe ik de custom propreties heb gebruikt in m
 }
 ```
 
-## 🌑 Media Queries
+## 🌞 Media Queries
